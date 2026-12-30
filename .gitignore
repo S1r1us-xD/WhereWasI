@@ -1,5 +1,11 @@
-node_modules
-dist
-src-tauri/target
+node_modules/
+dist/
+target/
+source/node_modules/
+source/dist/
+source/src-tauri/target/
 *.log
 .DS_Store
+# Keep app/data folder in git, but ignore any user books/library data added locally
+app/data/*
+!app/data/.gitkeep
